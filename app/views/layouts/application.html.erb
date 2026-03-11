@@ -23,7 +23,22 @@
     <%= javascript_importmap_tags %>
   </head>
 
-  <body>
+ <body>
+
+  <header>
+    <nav>
+      <h2>Hello World App</h2>
+      <p>Ruby on Rails learning project</p>
+    </nav>
+  </header>
+
+  <main>
     <%= yield %>
-  </body>
+  </main>
+
+  <footer>
+    <p>© <%= Time.current.year %> Daniel Lubiejewski</p>
+  </footer>
+
+</body>
 </html>
