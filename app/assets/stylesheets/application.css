@@ -1,10 +1,76 @@
-/*
- * This is a manifest file that'll be compiled into application.css.
- *
- * With Propshaft, assets are served efficiently without preprocessing steps. You can still include
- * application-wide styles in this file, but keep in mind that CSS precedence will follow the standard
- * cascading order, meaning styles declared later in the document or manifest will override earlier ones,
- * depending on specificity.
- *
- * Consider organizing styles into separate files for maintainability.
- */
+/* light styles reset */
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	font-family: ui-serif, Georgia, Cambria, "Times New Roman", serif;
+	min-height: 100vh;
+
+	background: linear-gradient(135deg, #1e3a8a, #7c3aed);
+
+	display: flex;
+	flex-direction: column;
+
+	color: #f9fafb;
+}
+
+header {
+	background: rgba(0, 0, 0, 0.35);
+	backdrop-filter: blur(6px);
+	padding: 20px 30px;
+	border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+	text-align: center;
+}
+
+header h2 {
+	font-size: 22px;
+	font-weight: 600;
+	letter-spacing: 0.5px;
+}
+
+main {
+	flex: 1;
+	max-width: 800px;
+	margin: 60px auto;
+	padding: 40px;
+
+	background: rgba(255, 255, 255, 0.08);
+	backdrop-filter: blur(10px);
+
+	border-radius: 14px;
+	box-shadow: 0 25px 60px rgba(0, 0, 0, 0.35);
+}
+
+section {
+	margin-bottom: 30px;
+}
+
+h1 {
+	font-size: 40px;
+	margin-bottom: 15px;
+}
+
+h2 {
+	margin-bottom: 12px;
+	color: #e9d5ff;
+}
+
+p {
+	margin-bottom: 12px;
+	color: #e5e7eb;
+	line-height: 1.7;
+}
+
+footer {
+	padding: 18px;
+	text-align: center;
+
+	background: rgba(0, 0, 0, 0.35);
+	border-top: 1px solid rgba(255, 255, 255, 0.1);
+
+	font-size: 14px;
+	color: #d1d5db;
+}
